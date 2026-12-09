@@ -1,0 +1,105 @@
+
+/* Common styling */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Background */
+
+.auth-background {
+    min-height: 100vh;
+    background-color: #f4eee8;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+/* Login and Register Cards */
+
+.login-card,
+.register-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Pizza Hut Header */
+
+.hut-header {
+    background-color: #bd291e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.hut-header h2 {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Card Body */
+
+.card-body {
+    padding: 30px;
+}
+
+.card-body h3 {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+/* Form Inputs */
+
+.form-control {
+    padding: 11px;
+    border-radius: 6px;
+}
+
+.form-control:focus {
+    border-color: #bd291e;
+    box-shadow: 0 0 5px rgba(189, 41, 30, 0.3);
+}
+
+/* Login and Register Button */
+
+.btn-danger {
+    background-color: #bd291e;
+    border-color: #bd291e;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.btn-danger:hover {
+    background-color: #941e16;
+    border-color: #941e16;
+}
+
+/* Links */
+
+a {
+    color: #bd291e;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 576px) {
+
+    .auth-background {
+        padding-top: 25px;
+    }
+
+    .card-body {
+        padding: 20px;
+    }
+
+}
